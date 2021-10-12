@@ -1,12 +1,12 @@
 import React, { useState } from "react";
-import Area from "../../../../../../lib/components/area";
+import Area from "../../../../../../lib/components/Area";
 import { useAppState } from "../../../../../../lib/context/app";
-import Pagination from "../../../../../../lib/components/grid/pagination";
+import Pagination from "../../../../../../lib/components/grid/Pagination";
 import { get } from "../../../../../../lib/util/get";
 import { useAlertContext } from "../../../../../../lib/components/modal/Alert";
 import formData from "../../../../../../lib/util/formData";
 import { Checkbox } from "../../../../../../lib/components/form/fields/Checkbox";
-import { Card } from "../../card";
+import { Card } from "../../Card";
 import axios from "axios";
 
 const Actions = ({ selectedIds = [], setSelectedRows }) => {

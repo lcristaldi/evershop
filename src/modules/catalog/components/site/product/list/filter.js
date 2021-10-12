@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Area from "../../../../../../lib/components/area";
 import { useAppState } from "../../../../../../lib/context/app";
 import { get } from "../../../../../../lib/util/get";
-import Sorting from "./sorting";
+import Sorting from "./Sorting";
 
 function Price({ activeFilters, updateFilter, minPrice = 0, maxPrice = 0 }) {
     const context = useAppState();
